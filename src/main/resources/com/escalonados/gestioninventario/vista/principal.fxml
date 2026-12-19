@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.escalonados.gestioninventario.controlador.PrincipalController"
+            styleClass="pantalla">
+
+    <top>
+        <HBox styleClass="barra-superior">
+            <Label text="Gran Libro de Registro Digital" styleClass="titulo-barra"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Cerrar sesión" styleClass="boton-barra" onAction="#cerrarSesion"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox styleClass="contenido" spacing="8">
+            <Label text="Hola, secretaria" styleClass="saludo"/>
+            <Label text="Elige un módulo para empezar" styleClass="texto-secundario"/>
+            <FlowPane hgap="24" vgap="24" styleClass="tarjetas">
+                <Button text="Inventario" styleClass="tarjeta-modulo" onAction="#irInventario"/>
+                <Button text="Usuarios" styleClass="tarjeta-modulo" onAction="#irUsuarios"/>
+                <Button text="Préstamos" styleClass="tarjeta-modulo" onAction="#irPrestamos"/>
+                <Button text="Incidencias" styleClass="tarjeta-modulo" onAction="#irIncidencias"/>
+                <Button text="Informes" styleClass="tarjeta-modulo" onAction="#irInformes"/>
+            </FlowPane>
+        </VBox>
+    </center>
+</BorderPane>
+
+
+

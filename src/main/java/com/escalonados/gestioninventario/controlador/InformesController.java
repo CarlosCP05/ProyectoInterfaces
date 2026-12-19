@@ -1,4 +1,4 @@
 package com.escalonados.gestioninventario.controlador;
 
-public class InformesController {
+public class InformesController extends ControladorBase{
 }

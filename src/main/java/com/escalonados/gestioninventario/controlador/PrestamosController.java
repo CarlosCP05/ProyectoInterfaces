@@ -1,4 +1,4 @@
 package com.escalonados.gestioninventario.controlador;
 
-public class PrestamosController {
+public class PrestamosController extends ControladorBase {
 }

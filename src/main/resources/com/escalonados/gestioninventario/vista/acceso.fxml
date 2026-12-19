@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns="http://javafx.com/javafx" xmlns:fx ="http://javafx.com/fxml"
+           fx:controller="com.escalonados.gestioninventario.controlador.AccesoController"
+           styleClass="pantalla">
+
+    <VBox styleClass="tarjeta-acceso" spacing="16" maxWidth="400" maxHeight="440">
+        <Label text="Gran Libro de Registro Digital" styleClass="titulo-acceso" wrapText="true"/>
+        <Label text="Acceso para personal autorizado" styleClass="texto-secundario"/>
+        <TextField fx:id="usuario" promptText="Usuario"/>
+        <PasswordField fx:id="contraseña" promptText="Contraseña"/>
+        <Label fx:id="mensajeError" styleClass="texto-error"/>
+        <Button text="Entrar" styleClass="boton-principal" maxWidth="-Infinity"
+                defaultButton="true" onAction="#entrar"/>
+    </VBox>
+
+</StackPane>

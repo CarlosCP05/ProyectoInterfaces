@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.escalonados.gestioninventario.controlador.IncidenciasController"
+            styleClass="pantalla">
+    <top>
+        <HBox styleClass="barra-superior">
+            <Button text="Volver" styleClass="boton-barra" onAction="#volver"/>
+            <Label text="Incidencias" styleClass="titulo-barra"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Cerrar sesión" styleClass="boton-barra" onAction="#cerrarSesion"/>
+        </HBox>
+    </top>
+    <center>
+        <Label text="Pantalla en construción" styleClass="texto-secundario"/>
+    </center>
+</BorderPane>

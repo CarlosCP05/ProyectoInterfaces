@@ -1,4 +1,4 @@
 package com.escalonados.gestioninventario.controlador;
 
-public class IncidenciasController {
+public class IncidenciasController extends ControladorBase{
 }

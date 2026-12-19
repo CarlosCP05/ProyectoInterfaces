@@ -1,0 +1,90 @@
+.root {
+    -fx-font-family: "Roboto", "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+}
+
+.pantalla {
+    -fx-background-color: #F5F7FA;
+}
+.barra-superior {
+    -fx-background-color: #1F4E79;
+    -fx-min-height: 64px;
+    -fx-padding: 0 24px;
+    -fx-spacing: 24px;
+    -fx-alignment: center-left;
+}
+
+.titulo-barra {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+.boton-barra {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+/*textos*/
+.saludo {
+    -fx-font-size: 28px;
+    -fx-text-fill: #1C1B1F;
+}
+.texto-secundario {
+    -fx-text-fill: #49454F;
+}
+.terto-error {
+    -fx-text-fill: #B3261E;
+}
+.contenido {
+    -fx-spacing: 40px 64px;
+}
+.tarjetas { -fx-padding: 32px 0 0 0; }
+
+/*acceso*/
+.tarjeta-acceso {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-padding: 32px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 12, 0, 0, 2);
+}
+
+.titulo-acceso { -fx-font-size: 24px; -fx-text-fill: #1C1B1F; }
+
+/*campos*/
+.text-field, .password-field {
+    -fx-pref-height: 56px;
+    -fx-background-color: white;
+    -fx-border-color: #79747E;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 0 16px;
+}
+
+/*botones*/
+.boton-principal {
+    -fx-background-color: #1F4E79;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-pref-height: 40px;
+    -fx-background-radius: 20px;
+    -fx-cursor: hand;
+}
+
+.tarjeta-modulo {
+    -fx-background-color: white;
+    -fx-border-color: #E0E3E8;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-pref-width: 368px;
+    -fx-pref-height: 160px;
+    -fx-font-size: 20px;
+    -fx-text-fill: #1C1B1F;
+    -fx-alignment: top-left;
+    -fx-padding: 24px;
+    -fx-cursor: hand;
+}
+.tarjeta-modulo:hover {
+    -fx-background-color: #E8F0F8;
+}
