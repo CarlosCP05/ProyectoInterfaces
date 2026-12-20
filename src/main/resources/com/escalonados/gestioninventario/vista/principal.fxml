@@ -15,15 +15,66 @@
     </top>
 
     <center>
-        <VBox styleClass="contenido" spacing="8">
+        <VBox styleClass="contenido" spacing="8" style="-fx-padding: 40 64 40 64;">
             <Label text="Hola, secretaria" styleClass="saludo"/>
             <Label text="Elige un módulo para empezar" styleClass="texto-secundario"/>
-            <FlowPane hgap="24" vgap="24" styleClass="tarjetas">
-                <Button text="Inventario" styleClass="tarjeta-modulo" onAction="#irInventario"/>
-                <Button text="Usuarios" styleClass="tarjeta-modulo" onAction="#irUsuarios"/>
-                <Button text="Préstamos" styleClass="tarjeta-modulo" onAction="#irPrestamos"/>
-                <Button text="Incidencias" styleClass="tarjeta-modulo" onAction="#irIncidencias"/>
-                <Button text="Informes" styleClass="tarjeta-modulo" onAction="#irInformes"/>
+
+            <FlowPane hgap="24" vgap="24" prefWrapLength="768" styleClass="tarjetas">
+
+                <Button styleClass="tarjeta-modulo" contentDisplay="GRAPHIC_ONLY" onAction="#irInventario">
+                    <graphic>
+                        <VBox styleClass="tarjeta-contenido">
+                            <Label text="Inventario" styleClass="tarjeta-titulo"/>
+                            <Label text="Alta, consulta y baja de equipos" styleClass="tarjeta-desc"/>
+                            <Region VBox.vgrow="ALWAYS"/>
+                            <Label text="RF-01" styleClass="tarjeta-rf"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+
+                <Button styleClass="tarjeta-modulo" contentDisplay="GRAPHIC_ONLY" onAction="#irUsuarios">
+                    <graphic>
+                        <VBox styleClass="tarjeta-contenido">
+                            <Label text="Usuarios" styleClass="tarjeta-titulo"/>
+                            <Label text="Profesores y alumnos" styleClass="tarjeta-desc"/>
+                            <Region VBox.vgrow="ALWAYS"/>
+                            <Label text="RF-02" styleClass="tarjeta-rf"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+
+                <Button styleClass="tarjeta-modulo" contentDisplay="GRAPHIC_ONLY" onAction="#irPrestamos">
+                    <graphic>
+                        <VBox styleClass="tarjeta-contenido">
+                            <Label text="Préstamos" styleClass="tarjeta-titulo"/>
+                            <Label text="Préstamos y devoluciones" styleClass="tarjeta-desc"/>
+                            <Region VBox.vgrow="ALWAYS"/>
+                            <Label text="RF-03" styleClass="tarjeta-rf"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+
+                <Button styleClass="tarjeta-modulo" contentDisplay="GRAPHIC_ONLY" onAction="#irIncidencias">
+                    <graphic>
+                        <VBox styleClass="tarjeta-contenido">
+                            <Label text="Incidencias" styleClass="tarjeta-titulo"/>
+                            <Label text="Averías de los equipos" styleClass="tarjeta-desc"/>
+                            <Region VBox.vgrow="ALWAYS"/>
+                            <Label text="RF-04" styleClass="tarjeta-rf"/>
+                        </VBox>
+                    </graphic>
+                </Button>
+
+                <Button styleClass="tarjeta-modulo" contentDisplay="GRAPHIC_ONLY" onAction="#irInformes">
+                    <graphic>
+                        <VBox styleClass="tarjeta-contenido">
+                            <Label text="Informes" styleClass="tarjeta-titulo"/>
+                            <Label text="Listados para imprimir y exportar" styleClass="tarjeta-desc"/>
+                            <Region VBox.vgrow="ALWAYS"/>
+                            <Label text="RF-05" styleClass="tarjeta-rf"/>
+                        </VBox>
+                    </graphic>
+                </Button>
             </FlowPane>
         </VBox>
     </center>

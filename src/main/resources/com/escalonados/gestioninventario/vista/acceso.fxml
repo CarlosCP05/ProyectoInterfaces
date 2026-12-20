@@ -6,12 +6,18 @@
            fx:controller="com.escalonados.gestioninventario.controlador.AccesoController"
            styleClass="pantalla">
 
-    <VBox styleClass="tarjeta-acceso" spacing="16" maxWidth="400" maxHeight="440">
-        <Label text="Gran Libro de Registro Digital" styleClass="titulo-acceso" wrapText="true"/>
-        <Label text="Acceso para personal autorizado" styleClass="texto-secundario"/>
+    <VBox styleClass="tarjeta-acceso" spacing="16" maxWidth="400" maxHeight="-Infinity">
+        <VBox spacing="4">
+            <Label text="Gran Libro de Registro Digital" styleClass="titulo-acceso" wrapText="true"/>
+            <Label text="Acceso para personal autorizado" styleClass="texto-secundario"/>
+        </VBox>
+
         <TextField fx:id="usuario" promptText="Usuario"/>
-        <PasswordField fx:id="contraseña" promptText="Contraseña"/>
-        <Label fx:id="mensajeError" styleClass="texto-error"/>
+        <VBox spacing="4">
+            <PasswordField fx:id="contraseña" promptText="Contraseña"/>
+            <Label fx:id="mensajeError" styleClass="texto-error"/>
+        </VBox>
+
         <Button text="Entrar" styleClass="boton-principal" maxWidth="-Infinity"
                 defaultButton="true" onAction="#entrar"/>
     </VBox>
